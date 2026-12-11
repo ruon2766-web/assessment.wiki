@@ -5,3 +5,5 @@
 あなたの名前を入力して診断するボタンをおしてください。
 
 ### これは h3 タグです。
+
+[こちらのリンクから遊べます](https://ruon2766-web.github.io/assessment/assessment.html)
