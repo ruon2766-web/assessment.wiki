@@ -4,10 +4,10 @@
 
 <i>**あなたの名前を入力して診断するボタンをおしてください。**<i>
 
-### これは h3 タグです。
+### ゲームへのリンク
 
 [こちらのリンクから遊べます](https://ruon2766-web.github.io/assessment/assessment.html)
 
-## 診断結果
+### 診断結果の詳細
 
-[こちら](https://github.com/ruon2766-web/assessment/wiki/Results)
+[診断結果の詳細はこちら](Results)
