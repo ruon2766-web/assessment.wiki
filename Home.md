@@ -7,3 +7,7 @@
 ### これは h3 タグです。
 
 [こちらのリンクから遊べます](https://ruon2766-web.github.io/assessment/assessment.html)
+
+## 診断結果
+
+[こちら]()
